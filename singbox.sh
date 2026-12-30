@@ -24,7 +24,7 @@ BIAO_BOX_UPSTREAM_VERSION="1.14.7"
 BIAO_BOX_REPO="0xdabiaoge/sblite-core"
 OFFICIAL_SINGBOX_REPO="SagerNet/sing-box"
 SINGBOX_CORE_LOCK_FILE="${SINGBOX_DIR}/core-version.lock"
-GITHUB_RAW_BASE="https://raw.githubusercontent.com/0xdabiaoge/singbox-lite/main"
+GITHUB_RAW_BASE="https://raw.githubusercontent.com/yu9955/singbox-lite/main"
 SCRIPT_UPDATE_URL="${GITHUB_RAW_BASE}/singbox.sh"
 
 # --- 核心工具函数 ---
